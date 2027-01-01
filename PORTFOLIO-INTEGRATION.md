@@ -22,10 +22,10 @@ A browser-based console adaptation of a C++ banking system featuring customer an
 pf-2025-banking-management-system-coursework
 ```
 
-Expected repository URL after creation:
+Public repository URL
 
 ```text
-https://github.com/FAIZANMUHAMMAD-311/pf-2025-banking-management-system-coursework
+https://github.com/thefaizanmuhammad/pf-2025-banking-management-system-coursework
 ```
 
 Do not add a live URL to the portfolio until the Vercel deployment is confirmed and tested.
